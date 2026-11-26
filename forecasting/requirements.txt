@@ -1,0 +1,3 @@
+# Use a separate environment: tfcausalimpact brings TensorFlow dependencies.
+-r ../requirements.txt
+tfcausalimpact
